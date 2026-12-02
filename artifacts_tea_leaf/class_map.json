@@ -1,0 +1,20 @@
+{
+  "label_to_idx": {
+    "1_Tea_algal_leaf_spot": 0,
+    "2_Brown_Blight": 1,
+    "3_Gray_Blight": 2,
+    "4_Helopeltis": 3,
+    "5_Red_spider": 4,
+    "6_Green_mirid_bug": 5,
+    "7_Healthy_leaf": 6
+  },
+  "idx_to_label": {
+    "0": "1_Tea_algal_leaf_spot",
+    "1": "2_Brown_Blight",
+    "2": "3_Gray_Blight",
+    "3": "4_Helopeltis",
+    "4": "5_Red_spider",
+    "5": "6_Green_mirid_bug",
+    "6": "7_Healthy_leaf"
+  }
+}
